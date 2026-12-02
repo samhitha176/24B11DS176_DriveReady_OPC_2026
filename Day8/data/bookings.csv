@@ -1,0 +1,5 @@
+customer_name,destination,travel_date,travellers,price_per_person,total_price,status
+Samhitha,Goa,2026-12-20,2,5000,10000,Approved by owner
+Arjun,Jaipur,2026-12-28,3,6000,18000,Approved by owner
+Priya,Manali,2026-12-22,2,12000,24000,Approved by owner
+Sneha,Goa,2026-12-26,2,5000,10000,Approved by owner
